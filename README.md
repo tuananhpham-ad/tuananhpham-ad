@@ -21,12 +21,6 @@
 `Trustworthy AI` · `LLM Agent Security` · `NLP` · `LLMs` · `RAG` · `Information Retrieval` · `Prompt Optimization` · `LLM Evaluation` · `CV` · `UAV` · `Edge AI` · `AI Safety`
 
 ---
-## 🎓 Education
-
-- **VNU University of Engineering and Technology**: B.Sc. in Information Technology, Aug 2023 to Jan 2027 (expected)
-- **Guangxi Normal University, China**: Summer Program on Intelligent Robots, 2026 (Chinese Government Scholarship, fully funded)
-
----
 
 ## 🛠 Tech Stack
 
