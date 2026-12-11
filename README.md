@@ -10,7 +10,7 @@
 - 🚀 I am also expanding my work toward **Computer Vision**, **UAV-based AI systems**, and **Edge AI**, with the goal of building intelligent systems that can operate efficiently in real-world environments.
 - 📚 I have worked on AI research projects across **financial**, **legal**, and **medical** domains.
 - 💬 Feel free to ask me about AI research, LLM systems, RAG pipelines, dataset construction, Computer Vision, UAV applications, Edge AI, or new opportunities.
-- 📫 Contact me through: [tuananhpham12072005@gmail.com](mailto:tuananhpham12072005@gmail.com)
+- 📫 Contact me through: [tuananhpham12072005@gmail.com](mailto:tuananhpham.aie@gmail.com)
 
 ---
 
